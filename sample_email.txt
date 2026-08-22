@@ -1,0 +1,11 @@
+From: security@northstar-example.com
+Reply-To: support@account-review.test
+Subject: Urgent: Verify Your Account
+Attachment: security_update.js
+
+Final warning: your account may be suspended within 24 hours.
+Please sign in to verify your account immediately:
+https://account-review.test/verify
+If you do not act now, access may be interrupted.
+
+This is fictional portfolio demonstration content.
